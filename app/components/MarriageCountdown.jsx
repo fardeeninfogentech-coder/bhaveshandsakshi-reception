@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 import { Phone } from "lucide-react";
 export default function MarriageCountdown() {
-  const TARGET_DATE = new Date("2026-12-20").getTime();
+  const TARGET_DATE = new Date("2026-12-22").getTime();
   const [timeLeft, setTimeLeft] = useState({
     days: 14,
     hours: 12,

@@ -63,67 +63,14 @@ useEffect(() => {
 
   const events = [
     {
-      date: "Saturday, 19th December 2026",
-      Main_title_ceremony: "Full Filmy Phool Masti",
-      image: "/assets/carnival.webp",
-      time: "1:00 pm - 4:00 pm",
-      venue: "Venue: Pool Lawn",
-
-      Main_title_ceremony2: "Disco Deewaane",
-      time2: "8:00 pm – 11:00 pm",
-      venue2: "Venue: Podium Lawn",
-      image2: "/assets/deewane.webp",
+      date: "Tuesday, 22nd December 2026",
+      Main_title_ceremony: "The Royal Evening",
+      image: "/assets/reception2.webp",
+      time: "8:30 pm - 12:00 pm",
+      venue: "followed by Dinner",
 
     },
-    {
-      date: "Sunday, 20th December 2026",
-
-      Main_title_ceremony: "Saath Sagun",
-      image: "/assets/sagun.webp",
-      time: "8:00 am",
     
-
-
-      Main_title_ceremony2: "Sehra Bandhan",
-      image2: "/assets/sehra.webp",
-      time2: "11:30 am",
-      venue2: "Venue: Anand Karaj Hall",
-
-      Main_title_ceremony3: "Band Baaja Baarat",
-      time3: "12:30 pm – 2:00 pm",
-      // venue3: "Pool Lawn",
-      image3: "/assets/baarat.webp",
-
-      Main_title_ceremony4: "Baaraatiyon Ka Dil Se Swagat",
-      time4: "2:00 pm – 3:00 pm",
-      venue4: "Venue: Anand Karaj Hal",
-      image4: "/assets/swagat.webp",
-
-
-      Main_title_ceremony5: "Jai Mala",
-      time5: "5:00 pm",
-      venue5: "Venue: Mahal Terrace",
-      image5: "/assets/jai_mala.webp",
-
-
-      Main_title_ceremony6: "Saat Vachan",
-      time6: "6:00 pm – 8:00 pm",
-      venue6: "Venue: Mahal Terrace",
-      image6: "/assets/vachan.webp",
-
-
-      Main_title_ceremony7: "The Family Jam",
-      time7: "10:00 pm – 12:00 am",
-      venue7: "Mahal Terrace",
-      image7: "/assets/jam.webp",
-
-
-
-    },
-
-
-
-
 
   ];
 
@@ -230,7 +177,7 @@ useEffect(() => {
 
       <div className="
     bg-[url('/assets/bhavesh_mobile.webp')]
-    md:bg-[url('/assets/bhavesh_desktop.webp')]  3xl:bg-[url('/assets/bhavesh_desktop.webp')]
+    md:bg-[url('/assets/bhavesh_desktop_reception.webp')]  3xl:bg-[url('/assets/bhavesh_desktop_reception.webp')]
     bg-cover bg-no-repeat bg-top md:bg-center w-full md:px-4 sm:px-8 overflow-hidden relative">
 
 
@@ -346,11 +293,7 @@ useEffect(() => {
           </div>
 
           <div className="mt-8 text-center">
-            {/* <h2 className="text-white font-cormorant 
-            text-3xl sm:text-5xl lg:text-[60px] leading-tight lg:tracking-wide tracking-wider">
-              cordially invites you
-            </h2> */}
-
+        
             <p className="text-white font-Cormorant-upright lg:text-[30px] md:text-2xl text-[19px] mt-6">
               cordially invites you<br />
               With the heavenly blessings of <br />
@@ -359,7 +302,7 @@ useEffect(() => {
 
 
             <p className="text-white font-Cormorant-upright lg:text-[30px] md:text-2xl text-[19px] mt-6">
-              to celebrate the joyous wedding of
+              to celebrate the wedding Reception of
             </p>
 
 
@@ -393,10 +336,10 @@ useEffect(() => {
           <div className="flex flex-col-1 justify-center items-center mt-10">
             <p className="text-white font-Cormorant-upright text-[14px] sm:text-base mt-2 text-center">
               <span className="text-[24px] uppercase font-bold">Venue</span>  <br />
-              <span className="text-[24px] ">Vijan Mahal</span> <br />
-              <span className="text-[20px]">114/2 and 107, Mandla - Jabalpur Rd, <br /> Tilhari, Madhya Pradesh 482020</span> <br />
+              <span className="text-[24px] ">The Prime Park</span> <br />
+              <span className="text-[20px]">Old Bypass Road, Amravati</span> <br />
               <a
-                href="https://maps.app.goo.gl/iH5R8UBvyehWnDnQA"
+                href="https://maps.app.goo.gl/E9GX9xNr3tuMAvTw8"
                 className="text-white underline md:text-sm text-[18px] mt-2 font-cormorant"
                 target="_blank"
               >
@@ -406,11 +349,11 @@ useEffect(() => {
 
           </div>
 
-          <p className="text-white font-Cormorant-upright lg:text-3xl md:text-2xl text-[24px] mt-15 md:mt-20 text-center">
-            THE WEDDING CELEBRATIONS
+          <p className="text-white font-Cormorant-upright lg:text-3xl md:text-2xl text-[24px] mt-15 md:mt-20 text-center uppercase ">
+           Reception CELEBRATION
           </p>
           <div className="flex justify-center mt-10 md:mb-30 3xl:mb-40">
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 lg:gap-32 gap-16 ">
+            <div className="grid grid-cols-1 sm:grid-cols-1 lg:grid-cols-1 lg:gap-32 gap-16 ">
               {events.map((event, i) => (
                 <div key={i} className="flex flex-col items-center text-center">
                   <p className="text-white font-Cormorant-upright text-[26px] lg:text-[30px] mb-6">
@@ -419,7 +362,7 @@ useEffect(() => {
                   </p>
                   <img
                     src={event.image}
-                    alt={event.Main_title_ceremony2}
+                    alt={event.Main_title_ceremony}
                     className="lg:w-80 w-60 sm:w-76  h-auto"
                   />
                   <h2 className="text-white font-Cormorant-upright lg:text-[45px] md:text-2xl text-[35px] mt-4 font-bold">
@@ -434,119 +377,8 @@ useEffect(() => {
                     {event.venue}
 
                   </p>
-                  {event.image2 && (<img
-                    src={event.image2}
-                    alt={event.venue}
-                    className="lg:w-80 w-60 sm:w-76  h-auto mt-6"
-                  />)}
-
-                  <h2 className="text-white font-Cormorant-upright lg:text-[45px] md:text-2xl text-[35px] font-bold">
-                    {event.Main_title_ceremony2}
-                  </h2>
-
-                  <p className="text-white font-Cormorant-upright text-[14px] sm:text-base ">
-                    <span className="text-[22px]">  {event.time2} </span>
-                  </p>
-                  <p className="text-white font-Cormorant-upright text-[24px]">
-                    {event.venue2}
-                  </p>
-
-
-
-
-                  {event.image3 && (<img
-                    src={event.image3}
-                    alt={event.venue}
-                    className="lg:w-80 w-60 sm:w-76  h-auto mt-6"
-                  />)}
-
-                  <h2 className="text-white font-Cormorant-upright lg:text-[45px] md:text-2xl text-[35px] font-bold">
-                    {event.Main_title_ceremony3}
-                  </h2>
-
-                  <p className="text-white font-Cormorant-upright text-[14px] sm:text-base ">
-                    <span className="text-[22px]">  {event.time3} </span>
-                  </p>
-                  {/* <p className="text-white font-Cormorant-upright text-[14px] sm:text-[24px]">
-                    {event.venue3}
-                  </p> */}
-
-
-                  {event.image4 && (<img
-                    src={event.image4}
-                    alt={event.venue}
-                    className="lg:w-80 w-60 sm:w-76  h-auto mt-6"
-                  />)}
-
-                  <h2 className="text-white font-Cormorant-upright lg:text-[45px] md:text-2xl text-[35px] font-bold">
-                    {event.Main_title_ceremony4}
-                  </h2>
-
-                  <p className="text-white font-Cormorant-upright text-[14px] sm:text-base ">
-                    <span className="text-[22px]">  {event.time4} </span>
-                  </p>
-                  <p className="text-white font-Cormorant-upright text-[24px]">
-                    {event.venue4}
-                  </p>
-
-
-
-
-                  {event.image5 && (<img
-                    src={event.image5}
-                    alt={event.venue}
-                    className="lg:w-80 w-60 sm:w-76  h-auto mt-6"
-                  />)}
-
-                  <h2 className="text-white font-Cormorant-upright lg:text-[45px] md:text-2xl text-[35px] font-bold">
-                    {event.Main_title_ceremony5}
-                  </h2>
-
-                  <p className="text-white font-Cormorant-upright text-[14px] sm:text-base ">
-                    <span className="text-[22px]">  {event.time5} </span>
-                  </p>
-                  <p className="text-white font-Cormorant-upright text-[24px]">
-                    {event.venue5}
-                  </p>
-
-
-
-                  {event.image6 && (<img
-                    src={event.image6}
-                    alt={event.venue}
-                    className="lg:w-80 w-60 sm:w-76  h-auto mt-6"
-                  />)}
-
-                  <h2 className="text-white font-Cormorant-upright lg:text-[45px] md:text-2xl text-[35px] font-bold">
-                    {event.Main_title_ceremony6}
-                  </h2>
-
-                  <p className="text-white font-Cormorant-upright text-[14px] sm:text-base ">
-                    <span className="text-[22px]">  {event.time6} </span>
-                  </p>
-                  <p className="text-white font-Cormorant-upright text-[24px]">
-                    {event.venue6}
-                  </p>
-
-
-                  {event.image7 && (<img
-                    src={event.image7}
-                    alt={event.venue}
-                    className="lg:w-80 w-60 sm:w-76  h-auto mt-6"
-                  />)}
-
-                  <h2 className="text-white font-Cormorant-upright lg:text-[45px] md:text-2xl text-[35px] font-bold">
-                    {event.Main_title_ceremony7}
-                  </h2>
-
-                  <p className="text-white font-Cormorant-upright text-[14px] sm:text-base ">
-                    <span className="text-[22px]">  {event.time7} </span>
-                  </p>
-                  <p className="text-white font-Cormorant-upright text-[24px]">
-                    {event.venue7}
-                  </p>
-
-
+                
+                
                 </div>
               ))}
             </div>

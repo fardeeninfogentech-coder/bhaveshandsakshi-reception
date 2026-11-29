@@ -13,12 +13,12 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://bhaveshandsakshi.vercel.app/"),
+  metadataBase: new URL("https://bhaveshandsakshi-reception.vercel.app/"),
 
   openGraph: {
     title: "Bhavesh Weds Sakshi",
-    description: "Join as they begin their forever. 19 & 20 December, 2026",
-    url: "https://bhaveshandsakshi.vercel.app/",
+    description: "Join as they begin their forever. 22 December, 2026",
+    url: "https://bhaveshandsakshi-reception.vercel.app/",
     siteName: "InviteArc",
     images: [
       {
@@ -35,12 +35,12 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Bhavesh Weds Sakshi",
-    description: "Join as they begin their forever. 19 & 20 December, 2026",
+    description: "Join as they begin their forever. 22 December, 2026",
     images: ["/og.jpg"],
   },
 
  other: {
-    "og:image:secure_url": "https://bhaveshandsakshi.vercel.app/og.jpg",
+    "og:image:secure_url": "https://bhaveshandsakshi-reception.vercel.app/og.jpg",
     "og:image:type": "image/jpeg",
   },
 
