@@ -63,7 +63,7 @@ useEffect(() => {
 
   const events = [
     {
-      date: "Tuesday, 22nd December 2026",
+      date: "Tuesday, 22nd December, 2026",
       Main_title_ceremony: "The Royal Evening",
       image: "/assets/reception2.webp",
       time: "8:30 pm - 12:00 pm",
@@ -349,9 +349,9 @@ useEffect(() => {
 
           </div>
 
-          <p className="text-white font-Cormorant-upright lg:text-3xl md:text-2xl text-[24px] mt-15 md:mt-20 text-center uppercase ">
+          {/* <p className="text-white font-Cormorant-upright lg:text-3xl md:text-2xl text-[24px] mt-15 md:mt-20 text-center uppercase ">
            Reception CELEBRATION
-          </p>
+          </p> */}
           <div className="flex justify-center mt-10 md:mb-30 3xl:mb-40">
             <div className="grid grid-cols-1 sm:grid-cols-1 lg:grid-cols-1 lg:gap-32 gap-16 ">
               {events.map((event, i) => (
@@ -407,7 +407,7 @@ useEffect(() => {
       </div>
 
 
-      <CoupleMessage />
+      {/* <CoupleMessage /> */}
 
       {/* <picture className="block w-full">
         <source

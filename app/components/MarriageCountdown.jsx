@@ -53,7 +53,7 @@ export default function MarriageCountdown() {
 
   return (
     <>
-      <div className="md:bg-[url('/assets/countdown_desktop_bg.png')] bg-[url('/assets/countdown_mobile_bg.jpg')] bg-cover bg-no-repeat pb-12 md:pt-0 pt-10 ">
+      <div className="md:bg-[url('/assets/countdown_desktop_bg.png')] bg-[url('/assets/countdown_mobile_bg.jpg')] bg-cover bg-no-repeat pb-12 md:pt-30 pt-10 ">
         <div className="min-h-280 md:min-h-300 lg:min-h-400 h-80">
           <h1 className="lg:text-[40px] md:text-5xl text-[40px] text-center text-[#FFF5B9] uppercaselg:pt-10 pt-6 font-Cormorant-upright">
             Our Countdown Starts
@@ -96,7 +96,7 @@ export default function MarriageCountdown() {
                 <Phone size={15} />
                 9421821082
               </a>
-              <p className="text-[19px] -mt-1"> Sudarshan Textile</p>
+              <p className="text-[19px] -mt-1"> Sudarshan Textile Agency</p>
               <h2 className="lg:text-3xl text-[22px] text-center text-[#FFF5B9] font-Cormorant-upright mt-4 font-bold">
                 Mahesh K. Adwani{" "}
               </h2>
